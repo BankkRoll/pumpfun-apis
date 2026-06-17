@@ -6,6 +6,10 @@ Complete documentation for all Pump.fun API endpoints and specifications.
 
 See the [endpoints/](endpoints/) folder for complete endpoint documentation or browse the [INDEX.md](endpoints/INDEX.md) for a full list.
 
+For a single combined spec of every endpoint across all versions, see [all-endpoints.json](all-endpoints.json) (245 paths / 283 operations, each tagged with its `x-source`).
+
+Dated, freshly-captured endpoint snapshots live in [captures/](captures/) — see [captures/README.md](captures/README.md). The latest ([2026-06-17](captures/2026-06-17/INDEX.md)) adds 120 endpoints reverse-engineered from live traffic, including bounties v2, callouts, communities, livestream, voice-chats, mayhem-mode, and fee-sharing. All captures are scrubbed of auth, wallet, session, and personal data.
+
 ## API Versions
 
 ### Frontend API v3 (Current)
